@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Monica Infanta - Student Portfolio</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ffe0ec, #e6d5ff);
+    color: #39234e;
+    min-height: 100vh;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(90deg, #7b2cbf, #b04acb);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+header p {
+    margin-top: 8px;
+    font-size: 18px;
+}
+
+/* Pages */
+
+.page {
+    display: none;
+    min-height: 75vh;
+    padding: 35px 15px;
+    text-align: center;
+}
+
+.page.active {
+    display: block;
+}
+
+/* Profile Card */
+
+.profile {
+    background: white;
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 35px 20px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(100, 30, 130, 0.18);
+}
+
+/* PHOTO DESIGN */
+
+.profile img {
+    display: block;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 6px solid #b45cdb;
+    object-fit: cover;
+    object-position: center;
+    margin: 0 auto 20px;
+    box-shadow: 0 5px 20px #b45cdb66;
+    background: #f3e5ff;
+}
+
+
+.profile h2 {
+    color: #9225b5;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.profile p {
+    font-size: 19px;
+    line-height: 2;
+    color: #35224b;
+}
+
+/* Buttons */
+
+.btn {
+    background: linear-gradient(90deg, #8528c2, #c16cf0);
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    margin-top: 25px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    background: #681b9b;
+}
+
+/* About Section */
+
+.about {
+    background: white;
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #00000015;
+    line-height: 1.8;
+}
+
+.about h2 {
+    color: #9225b5;
+    margin-bottom: 15px;
+}
+
+/* Academic Report */
+
+.report {
+    background: white;
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 35px 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #00000015;
+}
+
+.report h2 {
+    color: #9225b5;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #9225b5;
+    color: white;
+    padding: 15px 8px;
+}
+
+td {
+    background: #f1ddff;
+    color: #51246e;
+    padding: 16px 8px;
+    font-weight: bold;
+}
+
+th, td {
+    border: 2px solid #c084fc;
+}
+
+.percentage {
+    background: linear-gradient(90deg, #e0c3fc, #fbcfe8);
+    max-width: 320px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.percentage h1 {
+    font-size: 42px;
+    color: #8528c2;
+}
+
+/* Footer */
+
+footer {
+    background: #4a176d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Mobile */
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    .profile, .about, .report {
+        width: 95%;
+    }
+
+    table {
+        min-width: 520px;
+    }
+
+    .report {
+        overflow-x: auto;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to My Portfolio ✨</h1>
+    <p>My Personal Student Profile</p>
+</header>
+
+<!-- PAGE 1 -->
+
+<div id="page1" class="page active">
+
+    <div class="profile">
+
+        <!-- YOUR PHOTO -->
+        <img src="./student.jpg"
+             alt="Monica Infanta"
+             class="profile-photo">
+
+        <h2>D. Monica Infanta</h2>
+
+        <p><b>Name:</b> D. Monica Infanta</p>
+
+        <p><b>Roll No:</b> E25DA028</p>
+
+        <p><b>Class:</b> II B.Sc DS & AI</p>
+
+        <p><b>College:</b> SDNB Vaishnav College</p>
+
+        <button class="btn" id="academicBtn">
+            My Academics →
+        </button>
+
+    </div>
+
+    <div class="about">
+
+        <h2>About Me 🌸</h2>
+
+        <p>
+            Hello! I am Monica Infanta, a passionate college
+            student interested in technology, programming
+            and data analytics. I love learning new skills
+            and exploring creative ideas.
+        </p>
+
+        <h3>My Goal 🎯</h3>
+
+        <p>
+            My goal is to become a successful IT professional
+            and achieve my dreams through hard work.
+        </p>
+
+    </div>
+
+</div>
+
+<!-- PAGE 2 -->
+
+<div id="page2" class="page">
+
+    <div class="report">
+
+        <h2>🏆 MY ACADEMIC MARKS REPORT</h2>
+
+        <table>
+
+            <tr>
+                <th>X</th>
+                <th>XII</th>
+                <th>SEM 1</th>
+                <th>SEM 2</th>
+                <th>SEM 3</th>
+                <th>PERCENTAGE</th>
+            </tr>
+
+            <tr>
+                <td>459</td>
+                <td>570</td>
+                <td>80</td>
+                <td>89</td>
+                <td>87</td>
+                <td>86%</td>
+            </tr>
+
+        </table>
+
+        <div class="percentage">
+            <p>My Academic Percentage</p>
+            <h1>86%</h1>
+            <p>Keep Learning & Growing! 🌟</p>
+        </div>
+
+        <button class="btn" id="homeBtn">
+            ← Back to Home
+        </button>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Monica Infanta | Student Portfolio ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
